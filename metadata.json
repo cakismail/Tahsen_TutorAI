@@ -1,0 +1,7 @@
+{
+  "name": "Tahseen - AI Arabic Tutor",
+  "description": "An interactive AI tutor for Indonesian learners to practice Arabic speaking using the Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
